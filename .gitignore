@@ -1,0 +1,10 @@
+# Datos crudos y procesados (mantener estructura con .gitkeep)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep 
+!data/processed/.gitkeep
+
+# Formatos pesados o sensibles de datos
+*.csv
+*.xlsx
+*.xls
